@@ -15,4 +15,4 @@ COPY main.py .
 EXPOSE 5001
 
 # Define the command to run your app
-CMD ["python", "caas_app.py"]
+CMD ["python", "main.py"]
